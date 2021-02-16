@@ -1,5 +1,5 @@
 <div>
-  <h1>Welcome to the Pokédex Wiki!</h1>
+  <h2>Welcome to the Pokédex Wiki!</h2>
   <h2>ASP.NET Core 3.1 MVC/Web API Application</h2>
   <h3>
     <a href="https://mypokedex.azurewebsites.net/" target="_blank">MyPokedex [Hosted on Azure App Services]</a>
