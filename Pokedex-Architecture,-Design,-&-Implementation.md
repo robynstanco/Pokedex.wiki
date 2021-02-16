@@ -127,3 +127,4 @@
 </table>
 <h3>Tables</h3>
 <h3>Scripts</h3>
+<div>Populate*.sql files are used to seed the database. Insert commands are used to insert the data into the correct tables/lookups. Post deployment script is run on publish, which calls the Populate* files</div>
