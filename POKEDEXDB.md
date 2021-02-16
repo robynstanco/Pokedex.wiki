@@ -1,4 +1,3 @@
-<h2>POKEDEXDB</h2>
 <div>This database houses the data for the NationalDex Pokémon, their characteristics, and keeps track of a personal Pokédex.</div>
 <h3>Lookups</h3>
 <table>
