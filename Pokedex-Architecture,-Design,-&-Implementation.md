@@ -77,8 +77,50 @@
     <td>None</td>
   </tr>
   <tr>
+    <td>CategoryId</td>
+    <td>int, nullable</td>
+    <td>No</td>
+    <td>Foreign Key on tlkpCategory.Id</td>
+  </tr>
+  <tr>
+    <td>TypeOneId</td>
+    <td>int, nullable</td>
+    <td>No</td>
+    <td>Foreign Key on tlkpType.Id</td>
+  </tr>
+  <tr>
+    <td>TypeTwoId</td>
+    <td>int, nullable</td>
+    <td>No</td>
+    <td>Foreign Key on tlkpType.Id</td>
+  </tr>
+  <tr>
+    <td>AbilityId</td>
+    <td>int, nullable</td>
+    <td>No</td>
+    <td>Foreign Key on tlkpAbility.Id</td>
+  </tr>
+  <tr>
+    <td>HiddenAbilityId</td>
+    <td>int, nullable</td>
+    <td>No</td>
+    <td>Foreign Key on tlkpAbility.Id</td>
+  </tr>
+  <tr>
     <td>ImageURL</td>
     <td>varchar(MAX), nullable</td>
+    <td>No</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>HeightInInches</td>
+    <td>int</td>
+    <td>No</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>WeightInPounds</td>
+    <td>int</td>
     <td>No</td>
     <td>None</td>
   </tr>
