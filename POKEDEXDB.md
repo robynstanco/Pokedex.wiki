@@ -125,5 +125,62 @@
   </tr>
 </table>
 <h3>Tables</h3>
+<table>
+  <caption><strong>tblMyPokedex</strong></caption>
+  <tr>
+    <th>Name</th>
+    <th>Data Type</th>
+    <th>Is Primary Key</th>
+    <th>Constraints</th>
+  </tr>
+  <tr>
+    <td>Id</td>
+    <td>uniqueidentifier</td>
+    <td>Yes</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>PokemonId</td>
+    <td>int</td>
+    <td>No</td>
+    <td>Foreign Key on tlkpNationalDex.Id</td>
+  </tr>
+  <tr>
+    <td>Nickname</td>
+    <td>varchar(MAX), nullable</td>
+    <td>No</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>Level</td>
+    <td>int</td>
+    <td>No</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>Sex</td>
+    <td>bit, nullable</td>
+    <td>No</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>Date</td>
+    <td>Date, nullable</td>
+    <td>No</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>Location</td>
+    <td>varchar(MAX), nullable</td>
+    <td>No</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>PokeballId</td>
+    <td>int</td>
+    <td>No</td>
+    <td>Foreign Key on tlkpPokeball.Id</td>
+  </tr>
+</table>
 <h3>Scripts</h3>
 <div>Populate*.sql files are used to seed the database. Insert commands are used to insert the data into the correct tables/lookups. Post deployment script is run on publish, which calls the Populate* files</div>
