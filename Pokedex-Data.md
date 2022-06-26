@@ -65,11 +65,11 @@
   </tr>
   <tr>
     <td>tlkpNationalDexAbility</td>
-    <td>ICollection<tlkpNationalDex></td>
+    <td>ICollection of tlkpNationalDex</td>
   </tr>
   <tr>
     <td>tlkpNationalDexHiddenAbility</td>
-    <td>ICollection<tlkpNationalDex></td>
+    <td>ICollection of tlkpNationalDex</td>
   </tr>
 </table>
 <h3>Scaffold-DbContext</h3>
