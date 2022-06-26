@@ -91,6 +91,30 @@
     <td>ICollection of tlkpNationalDex</td>
   </tr>
 </table>
+todo
+<table>
+  <caption><strong>tlkpPokeball</strong></caption>
+  <tr>
+    <th>Name</th>
+    <th>Data Type</th>
+  </tr>
+  <tr>
+    <td>Id</td>
+    <td>int</td>
+  </tr>
+  <tr>
+    <td>Name</td>
+    <td>string</td>
+  </tr>
+  <tr>
+    <td>ImageURL</td>
+    <td>string</td>
+  </tr>
+<tr>
+    <td>tbkMyPokedex</td>
+    <td>ICollection of tblMyPokedex</td>
+  </tr>
+</table>
 <h3>Scaffold-DbContext</h3>
 <div>EntityFrameworkCore provides developers with a handy command to automatically generate the necessary DBContext and models given parameters.</div>
 <div><em>Scaffold-DbContext "Data Source=(localdb)\\MSSQLLocalDB;initial catalog=POKEDEXDB;integrated security=True;" Microsoft.EntityFrameworkCore.SqlServer -UseDatabaseNames -Tables tlkpAbility, tlkpCategory, tlkpNationalDex, tlkpPokeball, tlkpType, tblMyPokedex -OutputDir Models -ContextDir . -Force</em></div>
