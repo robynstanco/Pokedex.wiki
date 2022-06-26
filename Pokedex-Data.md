@@ -91,7 +91,85 @@
     <td>ICollection of tlkpNationalDex</td>
   </tr>
 </table>
-todo
+<table>
+  <caption><strong>tlkpNationalDex</strong></caption>
+  <tr>
+    <th>Name</th>
+    <th>Data Type</th>
+  </tr>
+  <tr>
+    <td>Id</td>
+    <td>int</td>
+  </tr>
+  <tr>
+    <td>Name</td>
+    <td>string</td>
+  </tr>
+  <tr>
+    <td>Japanese Name</td>
+    <td>string</td>
+  </tr>
+  <tr>
+    <td>Description</td>
+    <td>string</td>
+  </tr>
+  <tr>
+    <td>CategoryId</td>
+    <td>int?</td>
+  </tr>
+  <tr>
+    <td>TypeOneId</td>
+    <td>int?</td>
+  </tr>
+  <tr>
+    <td>TypeTwoId</td>
+    <td>int?</td>
+  </tr>
+  <tr>
+    <td>AbilityId</td>
+    <td>int?</td>
+  </tr>
+  <tr>
+    <td>HiddenAbilityId</td>
+    <td>int?</td>
+  </tr>
+  <tr>
+    <td>ImageURL</td>
+    <td>string</td>
+  </tr>
+  <tr>
+    <td>HeightInInches</td>
+    <td>int</td>
+  </tr>
+  <tr>
+    <td>WeightInPounds</td>
+    <td>int</td>
+  </tr>
+<tr>
+    <td>Ability</td>
+    <td>tlkpAbility</td>
+  </tr>
+<tr>
+    <td>Category</td>
+    <td>tlkpCategory</td>
+  </tr>
+<tr>
+    <td>HiddenAbility</td>
+    <td>tlkpAbility</td>
+  </tr>
+<tr>
+    <td>TypeOne</td>
+    <td>tlkpType</td>
+  </tr>
+<tr>
+    <td>TypeTwo</td>
+    <td>tlkpType</td>
+  </tr>
+<tr>
+    <td>tblMyPokedex</td>
+    <td>ICollection of tblMyPokedex</td>
+  </tr>
+</table>
 <table>
   <caption><strong>tlkpPokeball</strong></caption>
   <tr>
